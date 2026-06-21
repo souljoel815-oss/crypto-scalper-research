@@ -2,9 +2,17 @@
 
 A production-grade **real-time market-data pipeline** that captures high-frequency Binance Futures data over websockets and turns it into **clean, commission-aware, QA'd research datasets** ready for ML model training.
 
-> 🎥 **Demo:** _add your Loom link here_ · 🖼️ Screenshots in [`docs/screenshots/`](./docs/screenshots/)
->
+### 🟢 [▶ Live Demo](https://scalper.107-148-158-132.sslip.io) &nbsp;·&nbsp; [🌐 Portfolio](https://portfolio.107-148-158-132.sslip.io)
+
 > 🔒 This is a **showcase repo**. Full source available on request.
+
+---
+
+## Live dashboard
+
+Real-time monitoring of the pipeline and testnet trader — heartbeat stats, open/closed positions, execution gate, and per-symbol P&L:
+
+![Crypto Scalper live dashboard](./docs/screenshots/dashboard-live.png)
 
 ---
 
