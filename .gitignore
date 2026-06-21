@@ -1,0 +1,46 @@
+# === Secrets & credentials (NEVER commit) ===
+.env
+.env.*
+*.ini
+config.ini
+config.json
+*secret*
+*credential*
+*apikey*
+*api_key*
+*.key
+*.pem
+
+# === Runtime / generated data (proprietary or sensitive) ===
+output/
+raw_data/
+bars/
+research/
+nohup*.out
+*.db
+*.sqlite
+*.log
+*.jsonl
+*.parquet
+*.csv
+
+# === Models & datasets ===
+*.pkl
+*.joblib
+
+# === Python ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+!samples/
+!docs/
+!docs/screenshots/
